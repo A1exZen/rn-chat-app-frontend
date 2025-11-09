@@ -1,53 +1,69 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
- */
+import { scale, verticalScale } from "../utils/styling";
 
-import { Platform } from 'react-native';
+export const colors = {
+	primary: "#0B4870",
+	secondary: "#F3334D",
+	primaryLight: "#4E7E9D",
+	primaryDark: "#0052CC",
+	text: "#333333",
+	white: "#FFFFFF",
+	black: "#000000",
+	rose: "#FFC0CB",
+	otherBubble: "#E6E6FA",
+	myBubble: "#98FB98",
+	green: "#00FF00",
+	neutral50: "#F5F5F5",
+	neutral100: "#E0E0E0",
+	neutral200: "#C0C0C0",
+	neutral300: "#A9A9A9",
+	neutral400: "#808080",
+	neutral500: "#696969",
+	neutral600: "#484848",
+	neutral700: "#323232",
+	neutral800: "#1C1C1C",
+	neutral900: "#000000",
+}
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+export const spacingX = {
+	_3: scale(3),
+	_5: scale(5),
+	_7: scale(7),
+	_10: scale(10),
+	_15: scale(15),
+	_20: scale(20),
+	_25: scale(25),
+	_30: scale(30),
+	_35: scale(35),
+	_40: scale(40)
+}
 
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
-};
+export const spacingY = {
+	_5: verticalScale(5),
+	_7: verticalScale(7),
+	_10: verticalScale(10),
+	_12: verticalScale(12),
+	_15: verticalScale(15),
+	_20: verticalScale(20),
+	_25: verticalScale(25),
+	_30: verticalScale(30),
+	_35: verticalScale(35),
+	_40: verticalScale(40)
+}
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+export const radius = {
+	_3: verticalScale(3),
+	_5: verticalScale(5),
+	_7: verticalScale(7),
+	_10: verticalScale(10),
+	_15: verticalScale(15),
+	_17: verticalScale(17),
+	_20: verticalScale(20),
+	_30: verticalScale(30),
+	_40: verticalScale(40),
+	_50: verticalScale(50),
+	_60: verticalScale(60),
+	_70: verticalScale(70),
+	_80: verticalScale(80),
+	_90: verticalScale(90),
+	full: 200
+}
