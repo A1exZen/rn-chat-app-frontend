@@ -14,25 +14,29 @@ const Welcome = () => {
 				<View style={styles.centered}>
 					<Animated.Image
 						entering={FadeIn.duration(700).springify()}
-						source={require("@/assets/images/illustration-home.png")}
+						source={require("@/assets/images/logo.png")}
 						style={styles.welcomeImage}
 						resizeMode={"contain"}
 					/>
-					<Typo size={43} fontWeight={"900"} style={styles.title}>
-						Chat App
-					</Typo>
-					<Typo size={27} fontWeight={"500"} style={styles.subtitle}>
-						Общайся без границ и языковых барьеров
+					<Animated.Image
+						entering={FadeIn.duration(700).springify()}
+						source={require("@/assets/images/UNISONO.png")}
+						style={styles.welcomeImage}
+						resizeMode={"contain"}
+					/>
+					<Typo size={20} fontWeight={"400"} style={styles.subtitle}>
+						Partner chats. Team calls. Client meetings. Works everywhere
 					</Typo>
 				</View>
 
 				<Button
 					style={styles.button}
-					onPress={() => router.push("/(auth)/login")}
+					onPress={() => router.push("/(auth)/phone")}
 				>
-					<Typo color={colors.white} size={23} fontWeight={"bold"}>
-						Начать!
+					<Typo color={colors.white} size={21} fontWeight={"600"}>
+						Начать общаться
 					</Typo>
+					{/* <ChevronRight color={colors.white} /> */}
 				</Button>
 			</View>
 		</ScreenWrapper>
@@ -55,14 +59,18 @@ const styles = StyleSheet.create({
 		alignSelf: "center",
 	},
 	title: {
-		marginTop: verticalScale(30),
 		textAlign: "center",
 	},
 	subtitle: {
-		marginTop: verticalScale(10),
+		marginTop: verticalScale(20),
 		textAlign: "center",
+		color: colors.neutral500,
 	},
 	button: {
 		backgroundColor: colors.primary,
+		display: "flex",
+		flexDirection: "row",
+		gap: verticalScale(20),
+		alignItems: "center",
 	},
 });

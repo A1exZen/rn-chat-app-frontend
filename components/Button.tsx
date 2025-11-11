@@ -25,7 +25,7 @@ export default Button;
 const styles = StyleSheet.create({
 	button: {
 		backgroundColor: colors.primary,
-		borderRadius: radius.full,
+		borderRadius: radius._15,
 		borderCurve: "continuous",
 		height: verticalScale(56),
 		justifyContent: "center",

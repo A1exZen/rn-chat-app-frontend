@@ -1,3 +1,4 @@
+import { StyleSheet } from "react-native";
 import { scale, verticalScale } from "../utils/styling";
 
 export const colors = {
@@ -67,3 +68,30 @@ export const radius = {
 	_90: verticalScale(90),
 	full: 200
 }
+
+
+export const layout = StyleSheet.create({
+	container: {
+		flex: 1,
+		justifyContent: "space-between",
+
+	},
+	header: {
+		paddingHorizontal: spacingX._20,
+		paddingTop: spacingY._15,
+		paddingBottom: spacingY._15,
+		flexDirection: "row",
+		justifyContent: "space-between",
+		alignItems: "center",
+	},
+	content: {
+		flex: 1,
+		paddingHorizontal: spacingX._20,
+		justifyContent: "space-between",
+		backgroundColor: colors.white,
+		borderTopLeftRadius: radius._50,
+		borderTopRightRadius: radius._50,
+		borderCurve: "continuous",
+		paddingVertical: spacingY._40,
+	},
+});

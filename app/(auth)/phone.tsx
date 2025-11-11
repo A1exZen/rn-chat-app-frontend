@@ -1,10 +1,7 @@
 import PhoneScreen from "@/screens/auth/PhoneScreen";
-import { useRouter } from "expo-router";
 import React from "react";
 
 export default function PhonePage() {
-	const router = useRouter();
-
 	return <PhoneScreen />;
 }
 
